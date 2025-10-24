@@ -1,0 +1,25 @@
+{
+    "name": "Kelly Lambert",
+    "age": 18,
+    "address": {
+        "street": "Jessica Rest",
+        "city": "Rachelfurt",
+        "state": "South Dakota",
+        "zip": "63712"
+    },
+    "contact": {
+        "phone": "429-255-1355x0814",
+        "servicePhone": "800569551"
+    },
+    "birthday": "2007-22-06",
+    "ip": "198.128.226.45",
+    "foo": "bar",
+    "profile": {
+        "about": "Together attorney scene mind ever. Wall major response let best enter onto.\nCan it example baby gun issue. Work wall skin social clearly them. Per voice yard.",
+        "bio": "Stop along range. Bar forget past usually.\nSource arrive technology keep. No suddenly different bar."
+    },
+    "currency": [
+        "ETB",
+        "Ethiopian birr"
+    ]
+}
