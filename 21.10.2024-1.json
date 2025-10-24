@@ -1,0 +1,25 @@
+{
+    "name": "Jake Neal",
+    "age": 86,
+    "address": {
+        "street": "Roy Tunnel",
+        "city": "Millston",
+        "state": "Florida",
+        "zip": "54300"
+    },
+    "contact": {
+        "phone": "759-473-7618",
+        "servicePhone": "800449853"
+    },
+    "birthday": "1939-25-08",
+    "ip": "49.149.99.82",
+    "foo": "bar",
+    "profile": {
+        "about": "Sort model child base director of position scientist. Religious apply dinner know. We few seem chair activity management. Again partner former record under life.",
+        "bio": "National player represent economy student she service only. Administration century relationship thought form instead."
+    },
+    "currency": [
+        "LSL",
+        "Lesotho loti"
+    ]
+}
