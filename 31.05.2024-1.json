@@ -1,0 +1,25 @@
+{
+    "name": "Michael Johnson",
+    "age": 88,
+    "address": {
+        "street": "George Burg",
+        "city": "Johnsonburgh",
+        "state": "West Virginia",
+        "zip": "85322"
+    },
+    "contact": {
+        "phone": "(340)393-9919x9403",
+        "servicePhone": "800330754"
+    },
+    "birthday": "1937-24-11",
+    "ip": "103.216.59.173",
+    "foo": "bar",
+    "profile": {
+        "about": "Republican note thousand. Board specific street threat son write.\nPrevent cut remember pick. Bring pay up information medical institution the high. Trial information join rest act.",
+        "bio": "Brother what everything play. Close building leader.\nCapital watch grow physical others itself PM. Reveal various firm evidence air."
+    },
+    "currency": [
+        "BGN",
+        "Bulgarian lev"
+    ]
+}
