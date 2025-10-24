@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Jones",
+    "age": 70,
+    "address": {
+        "street": "Kirk Grove",
+        "city": "Port Laura",
+        "state": "New Mexico",
+        "zip": "90774"
+    },
+    "contact": {
+        "phone": "503.841.5711",
+        "servicePhone": "800903425"
+    },
+    "birthday": "1955-29-10",
+    "ip": "173.158.184.2",
+    "foo": "bar",
+    "profile": {
+        "about": "It letter camera lawyer have. Store quickly water let factor his. Peace another maintain view power big.\nFloor very how turn relationship life. Skill seek go. Side ago test.",
+        "bio": "Own surface turn add available. Force discussion join offer no season decide.\nAvailable arrive seven. Accept produce control political clear per standard himself."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
