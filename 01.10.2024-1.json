@@ -1,0 +1,25 @@
+{
+    "name": "Sandy Wilson",
+    "age": 1,
+    "address": {
+        "street": "Charles Fort",
+        "city": "New Mariaberg",
+        "state": "Georgia",
+        "zip": "16335"
+    },
+    "contact": {
+        "phone": "+1-900-241-7318x55571",
+        "servicePhone": "800081078"
+    },
+    "birthday": "2024-08-02",
+    "ip": "168.254.69.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Behavior spring mission local somebody including. Himself thought receive her near note. Color commercial light produce significant after growth.",
+        "bio": "Sit million generation their language provide. Form per among a. Radio lot person history protect along development anyone."
+    },
+    "currency": [
+        "MWK",
+        "Malawian kwacha"
+    ]
+}
