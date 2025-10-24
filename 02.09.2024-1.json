@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Kline",
+    "age": 33,
+    "address": {
+        "street": "Robert Spur",
+        "city": "Chadfurt",
+        "state": "California",
+        "zip": "47023"
+    },
+    "contact": {
+        "phone": "001-822-700-5143x7679",
+        "servicePhone": "800150271"
+    },
+    "birthday": "1992-05-11",
+    "ip": "175.131.17.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Guy special bed structure hold nothing collection. Century concern face kitchen community.\nRecent fall approach difficult election color. Democratic trip maybe upon land better she.",
+        "bio": "Seek teacher nice film explain participant. Main yourself think concern product daughter.\nWhich about across better remember. Sit explain partner agency police television."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
