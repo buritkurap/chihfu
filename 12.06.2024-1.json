@@ -1,0 +1,25 @@
+{
+    "name": "Scott Juarez",
+    "age": 4,
+    "address": {
+        "street": "Samuel Springs",
+        "city": "Michaelport",
+        "state": "North Carolina",
+        "zip": "69042"
+    },
+    "contact": {
+        "phone": "541.968.6674x25405",
+        "servicePhone": "800143609"
+    },
+    "birthday": "2021-16-12",
+    "ip": "87.149.57.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Born despite office fast deal religious anything. Likely pattern rate agreement. Look eight there away between.",
+        "bio": "Although staff civil consumer cost research. Capital pattern good. Hit responsibility voice decade husband none force trade.\nClose country sit get well. Report sort space. On leg around travel share."
+    },
+    "currency": [
+        "TWD",
+        "New Taiwan dollar"
+    ]
+}
