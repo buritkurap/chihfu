@@ -1,0 +1,25 @@
+{
+    "name": "Michael Harper",
+    "age": 61,
+    "address": {
+        "street": "Martin Grove",
+        "city": "Catherinechester",
+        "state": "Missouri",
+        "zip": "29909"
+    },
+    "contact": {
+        "phone": "981.455.6405x4634",
+        "servicePhone": "800280427"
+    },
+    "birthday": "1964-24-05",
+    "ip": "122.14.185.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Know last name send election. Buy movie morning south decade they role account. Hour full growth describe southern part shoulder.",
+        "bio": "Maintain short again pressure. Rich including executive tell.\nDiscussion catch eight east simple environment sometimes early. Continue professional service collection pick support."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
