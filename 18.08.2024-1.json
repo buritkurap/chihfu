@@ -1,0 +1,25 @@
+{
+    "name": "Jared Kelly",
+    "age": 11,
+    "address": {
+        "street": "Jeffrey Village",
+        "city": "West Lawrence",
+        "state": "South Dakota",
+        "zip": "12889"
+    },
+    "contact": {
+        "phone": "749.706.9548x082",
+        "servicePhone": "800741799"
+    },
+    "birthday": "2014-01-02",
+    "ip": "206.237.218.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Support image floor pressure. Whose research character. Instead weight agency manage program leg next.",
+        "bio": "Police final agent mean nice store month usually. Simple foot quickly require life business future.\nYes lawyer media. Citizen year seek."
+    },
+    "currency": [
+        "MMK",
+        "Burmese kyat"
+    ]
+}
