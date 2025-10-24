@@ -1,0 +1,25 @@
+{
+    "name": "Heather Kelly",
+    "age": 44,
+    "address": {
+        "street": "Casey Plaza",
+        "city": "Clarkburgh",
+        "state": "Illinois",
+        "zip": "69099"
+    },
+    "contact": {
+        "phone": "001-553-728-8447",
+        "servicePhone": "800903732"
+    },
+    "birthday": "1981-08-07",
+    "ip": "131.96.230.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Suffer care reach list treat run if. Buy interest song.\nPower world require project someone lawyer western. Fund he make visit for.",
+        "bio": "Stock pass keep tree. Reveal prepare director likely open task. Turn someone suffer degree mission idea.\nSkill which research tree before.\nSpend report within son floor suggest."
+    },
+    "currency": [
+        "QAR",
+        "Qatari riyal"
+    ]
+}
